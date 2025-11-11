@@ -1,0 +1,1 @@
+aws ec2 run-instances --image-id xxxx --instance-type t3.micro --key-name yyyy --security-group-ids zzzz
